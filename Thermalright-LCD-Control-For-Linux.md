@@ -129,7 +129,7 @@ sudo systemctl stop thermalright-lcd-control.service
 
 ## Add new device
 
-In [HOWTO.md](How-to-add-a-new-device) I detail all the steps I gone through to find out how myy device works and all steps to add
+In section [How to add a new device](How-to-add-a-new-device) I detail all the steps I gone through to find out how myy device works and all steps to add
 a new device.
 
 ## License
